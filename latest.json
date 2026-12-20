@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T23:35:05+08:00",
+  "generatedAt": "2026-12-20T13:32:54+08:00",
   "report": {
     "schemaVersion": 1,
-    "date": "2026-12-19",
-    "updatedAt": "2026-12-19T23:35:05+08:00",
+    "date": "2026-12-20",
+    "updatedAt": "2026-12-20T13:32:54+08:00",
     "contentStatus": "部分來源沿用",
     "editions": {
       "morning": {
         "label": "晨報",
         "time": "08:30",
-        "publishedAt": "2026-12-19T13:39:31+08:00",
+        "publishedAt": "2026-12-20T13:32:54+08:00",
         "kicker": "Morning intelligence",
         "readTime": "閱讀時間 8 分鐘",
         "headline": [
@@ -113,7 +113,7 @@
             "category": "流動性",
             "region": "全球",
             "title": "美元流動性晨間檢查：廣義美元 125.16、美元／臺幣 33.103",
-            "summary": "事實：美元廣義指數變動 −0.03%，美元／臺幣變動 +0.00%，比特幣 24 小時變動 +4.84%。推論：美元若走強且高波動資產轉弱，亞洲資金承接力通常較受限制；若美元轉弱，外資換匯壓力可能減輕。",
+            "summary": "事實：美元廣義指數變動 −0.03%，美元／臺幣變動 +0.00%，比特幣 24 小時變動 −1.44%。推論：美元若走強且高波動資產轉弱，亞洲資金承接力通常較受限制；若美元轉弱，外資換匯壓力可能減輕。",
             "impact": "美元、臺幣、加密資產",
             "links": [
               {
@@ -216,7 +216,7 @@
       "evening": {
         "label": "晚報",
         "time": "18:30",
-        "publishedAt": "2026-12-19T23:35:05+08:00",
+        "publishedAt": null,
         "kicker": "Evening intelligence",
         "readTime": "閱讀時間 8 分鐘",
         "headline": [
@@ -421,23 +421,23 @@
       }
     },
     "dailyKnowledge": {
-      "number": "NO. 353",
-      "date": "2026.12.19",
-      "category": "文學歷史",
+      "number": "NO. 354",
+      "date": "2026.12.20",
+      "category": "自然科學",
       "readTime": "60 秒讀懂",
-      "title": "死海古卷為何改變古代文本研究？",
-      "summary": "死海古卷包含兩千多年前的宗教與社群文獻，讓研究者能比較不同時期的抄本、語言與文本流傳方式。",
-      "takeaway": "古代文本不是固定不變的單一路線；抄寫、保存與社群使用都會留下歷史痕跡。",
+      "title": "珊瑚白化不等於珊瑚立即死亡",
+      "summary": "海水過熱會使珊瑚排出共生藻而失去顏色；若壓力及時解除，部分珊瑚仍可能恢復，但長期或反覆熱浪會提高死亡風險。",
+      "takeaway": "白化是嚴重壓力訊號，持續時間與重複頻率決定生態系能否修復。",
       "links": [
         {
-          "label": "以色列博物館｜死海古卷",
-          "url": "https://www.imj.org.il/en/wings/shrine-book/dead-sea-scrolls"
+          "label": "NOAA｜珊瑚白化",
+          "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html"
         }
       ]
     },
     "events": [
       {
-        "time": "12.26",
+        "time": "12.27",
         "region": "全球",
         "event": "下一週主要官方資料發布行程",
         "level": "中"
@@ -445,8 +445,8 @@
     ]
   },
   "marketSnapshot": {
-    "generatedAt": "2026-12-19T23:35:05+08:00",
-    "edition": "晚報免費雲端資料快照",
+    "generatedAt": "2026-12-20T13:32:54+08:00",
+    "edition": "晨報免費雲端資料快照",
     "items": [
       {
         "key": "taiex",
@@ -581,10 +581,10 @@
       {
         "key": "bitcoin",
         "label": "比特幣",
-        "value": "$47,392.19",
-        "change": "+4.58%",
-        "tone": "up",
-        "asOf": "2026-12-19T23:35:05+08:00",
+        "value": "$46,336.56",
+        "change": "−1.44%",
+        "tone": "down",
+        "asOf": "2026-12-20T13:32:54+08:00",
         "source": "Coinbase",
         "sourceUrl": "https://www.coinbase.com/price/bitcoin"
       }
@@ -595,7 +595,7 @@
     "entries": [
       {
         "date": "2026-12-19",
-        "archivedAt": "2026-12-19T23:35:05+08:00",
+        "archivedAt": "2026-12-20T13:32:54+08:00",
         "report": {
           "schemaVersion": 1,
           "date": "2026-12-19",
